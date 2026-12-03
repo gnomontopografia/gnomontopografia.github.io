@@ -1,0 +1,16 @@
+/* Compartir fichas individuales */
+.product-share-row{display:flex;justify-content:flex-end;margin-top:12px}
+.product-share-button{display:inline-flex;gap:7px;align-items:center;justify-content:center;border:1px solid #d4e5d9;background:#f7faf6;color:#215f49;border-radius:100px;padding:8px 13px;min-height:36px;font-size:12px;font-weight:750;cursor:pointer}
+.product-share-button:hover{background:#e7f3e9;border-color:#a8c8b5}
+.product-share-button svg{width:16px;height:16px;flex:none}
+.store-card.shared-product-highlight{outline:3px solid #21835e;outline-offset:4px}
+.product-share-dialog{width:min(440px,calc(100% - 32px));border:1px solid #d4e5d9;border-radius:20px;padding:25px;background:#fff;color:#263b3b;box-shadow:0 24px 80px #092c2c44}
+.product-share-dialog::backdrop{background:#092c2c88}
+.product-share-dialog h2{font-size:22px;letter-spacing:-.025em;margin:0 35px 12px 0}
+.product-share-dialog p{font-size:13px;color:#667977;margin:0 0 14px}
+.product-share-dialog label{display:block;font-size:12px;font-weight:750;margin:0 0 6px}
+.product-share-dialog input{width:100%;font:inherit;font-size:13px;border:1px solid #cbdccb;border-radius:9px;padding:12px;background:#f7faf6}
+.product-share-dialog .share-close{position:absolute;right:16px;top:16px;border:1px solid #d4e5d9;border-radius:50%;background:white;color:#215f49;width:34px;height:34px;font-size:20px;cursor:pointer}
+.product-share-dialog .share-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.product-share-dialog .share-status{min-height:20px;margin:12px 0 0;color:#176b50}
+@media(max-width:590px){.product-share-dialog .share-actions>*{flex:1;white-space:normal}.product-share-button{min-height:42px}}
